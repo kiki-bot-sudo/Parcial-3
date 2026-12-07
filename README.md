@@ -17,8 +17,8 @@ asíncronas fuera de orden.
 ### Pasos
 
 ```bash
-git clone https://github.com/kiki-bot-sudo/proyecto-base.git
-cd proyecto-base
+git clone https://github.com/kiki-bot-sudo/Parcial-3.git
+cd Parcial-3
 
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
